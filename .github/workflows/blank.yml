@@ -8,6 +8,6 @@ jobs:
 
     steps:
       - name: saying hello
-      - run: echo "hello Saurabh"
+        run: echo "hello Saurabh"
   
   
