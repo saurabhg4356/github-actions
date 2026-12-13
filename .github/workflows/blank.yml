@@ -1,0 +1,13 @@
+name: Saying hello
+on: 
+  workflow_dispatch:
+
+jobs:
+  saying-hello:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: saying hello
+      - run: echo "hello Saurabh"
+  
+  
