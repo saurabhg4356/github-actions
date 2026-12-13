@@ -4,7 +4,7 @@ on:
 
 jobs:
   hello:
-  runs-on:
+  runs-on: ubuntu-latest
     steps:
       -name : hello
       -run : echo "hello"
