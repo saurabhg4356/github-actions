@@ -1,0 +1,10 @@
+name : Helo Brother
+on:
+  workflow_dispatch:
+
+jobs:
+  hello:
+  runs-on:
+    steps:
+      -name : hello
+      -run : echo "hello"
